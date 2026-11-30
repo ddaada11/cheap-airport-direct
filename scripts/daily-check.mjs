@@ -15,6 +15,11 @@ const UPTIME = join(root, 'data', 'uptime.json')
 const README = join(root, 'README.md')
 const KEEP_DAYS = 30
 
+// 本期核心指标：能不能不开代理打开。清掉代理变量。
+delete process.env.HTTPS_PROXY
+delete process.env.HTTP_PROXY
+delete process.env.NODE_USE_ENV_PROXY
+
 const UA =
   'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36'
 
@@ -86,7 +91,7 @@ const lines = []
 lines.push('## 最近 7 天可用性（每日自动检测）', '')
 lines.push(
   '> 每天早上自动探测各家官网，`✅` 能正常打开（<1.5 秒），`🟡` 能打开但偏慢，`❌` 打不开。' +
-    '**这一列是机器测的，比任何评测都真实——连续 7 天全绿才说明站是活的。**',
+    '**这一列是「国内直连」测的——不开代理能不能打开官网，这直接决定读者能不能完成注册。**',
   ''
 )
 lines.push(`| 机场 | ${days.map(fmtDay).join(' | ')} | 可用率 |`)

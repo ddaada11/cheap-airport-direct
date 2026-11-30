@@ -1,7 +1,5 @@
 [
   { "name": "Matcha Network", "hosts": ["matcha.fo", "matcha.su"] },
-  { "name": "药娘云", "hosts": ["xn--9kqv4zdq7a.com"] },
-  { "name": "星辰VPN", "hosts": ["lujiji.top"] },
   { "name": "无忧链接", "hosts": ["wuyoulianjie.my", "vip02.worryfreeaff.com"] },
-  { "name": "云起机场", "hosts": ["m.mingfeng-mall.xyz", "vps1.hankli1214.xyz"] }
+  { "name": "ParaWorld 平行世界", "hosts": ["paraworldlink.com"] }
 ]
