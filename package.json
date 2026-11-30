@@ -1,0 +1,7 @@
+﻿{
+  "name": "cheap-airport-direct",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": { "daily": "node scripts/daily-check.mjs" }
+}

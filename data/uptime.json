@@ -1,0 +1,42 @@
+{
+  "updated": "2026-11-30T16:26:11.525Z",
+  "days": {
+    "2026-12-01": {
+      "Matcha Network": {
+        "ok": true,
+        "ms": 1935,
+        "code": 200,
+        "note": "",
+        "host": "matcha.fo"
+      },
+      "药娘云": {
+        "ok": true,
+        "ms": 1339,
+        "code": 200,
+        "note": "",
+        "host": "xn--9kqv4zdq7a.com"
+      },
+      "星辰VPN": {
+        "ok": true,
+        "ms": 1282,
+        "code": 200,
+        "note": "",
+        "host": "lujiji.top"
+      },
+      "无忧链接": {
+        "ok": true,
+        "ms": 1526,
+        "code": 200,
+        "note": "",
+        "host": "wuyoulianjie.my"
+      },
+      "云起机场": {
+        "ok": true,
+        "ms": 1462,
+        "code": 200,
+        "note": "",
+        "host": "m.mingfeng-mall.xyz"
+      }
+    }
+  }
+}
