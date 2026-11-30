@@ -91,7 +91,7 @@ const lines = []
 lines.push('## 最近 7 天可用性（每日自动检测）', '')
 lines.push(
   '> 每天早上自动探测各家官网，`✅` 能正常打开（<1.5 秒），`🟡` 能打开但偏慢，`❌` 打不开。' +
-    '**这一列是「国内直连」测的——不开代理能不能打开官网，这直接决定读者能不能完成注册。**',
+    '**这一列是「官网当前是否可访问」的机器检测（GitHub Actions 境外节点）。**注意：境外节点能打开 ≠ 国内直连能打开。文中标注的「国内直连」是作者用国内网络人工实测的结论，两者不同，别混看。',
   ''
 )
 lines.push(`| 机场 | ${days.map(fmtDay).join(' | ')} | 可用率 |`)
@@ -103,7 +103,7 @@ for (const a of airports) {
   lines.push(`| **${a.name}** | ${cells.join(' | ')} | ${rate} |`)
 }
 lines.push('')
-lines.push(`*最近一次检测：${day}（北京时间）｜检测节点：GitHub Actions（境外）*`, '')
+lines.push(`*最近一次检测：${day}（北京时间）｜检测节点：GitHub Actions（境外机房，非国内网络）｜仅代表官网可访问，不代表国内直连可达*`, '')
 
 const block = lines.join('\n')
 
