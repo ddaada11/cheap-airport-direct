@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T02:55:27.290Z",
+  "updated": "2026-12-18T01:51:31.105Z",
   "days": {
     "2026-12-01": {
       "Matcha Network": {
@@ -236,6 +236,22 @@
       "ParaWorld 平行世界": {
         "ok": true,
         "ms": 794,
+        "code": 200,
+        "note": "",
+        "host": "paraworldlink.com"
+      }
+    },
+    "2026-12-18": {
+      "Matcha Network": {
+        "ok": true,
+        "ms": 866,
+        "code": 200,
+        "note": "",
+        "host": "matcha.fo"
+      },
+      "ParaWorld 平行世界": {
+        "ok": true,
+        "ms": 772,
         "code": 200,
         "note": "",
         "host": "paraworldlink.com"
