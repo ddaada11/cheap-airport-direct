@@ -1,22 +1,6 @@
 {
-  "updated": "2027-01-01T03:23:43.276Z",
+  "updated": "2027-01-02T02:59:15.073Z",
   "days": {
-    "2026-12-01": {
-      "Matcha Network": {
-        "ok": true,
-        "ms": 1132,
-        "code": 200,
-        "note": "",
-        "host": "matcha.fo"
-      },
-      "ParaWorld 平行世界": {
-        "ok": true,
-        "ms": 805,
-        "code": 200,
-        "note": "",
-        "host": "paraworldlink.com"
-      }
-    },
     "2026-12-03": {
       "Matcha Network": {
         "ok": true,
@@ -476,6 +460,22 @@
       "ParaWorld 平行世界": {
         "ok": true,
         "ms": 816,
+        "code": 200,
+        "note": "",
+        "host": "paraworldlink.com"
+      }
+    },
+    "2027-01-02": {
+      "Matcha Network": {
+        "ok": true,
+        "ms": 1072,
+        "code": 200,
+        "note": "",
+        "host": "matcha.fo"
+      },
+      "ParaWorld 平行世界": {
+        "ok": true,
+        "ms": 725,
         "code": 200,
         "note": "",
         "host": "paraworldlink.com"
